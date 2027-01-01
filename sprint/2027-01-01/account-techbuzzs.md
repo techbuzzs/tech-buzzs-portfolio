@@ -1,0 +1,1 @@
+- 2027-01-01: Archived completed portfolio release; handoff and safety locks recorded; two owner confirmations remain (hosting and registry status).
